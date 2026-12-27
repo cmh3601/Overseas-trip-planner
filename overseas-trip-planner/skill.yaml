@@ -1,0 +1,5 @@
+name: overseas_trip_planner
+title: 出國旅遊規劃
+description: 使用者要規劃或調整出國自由行時使用。常見說法：「幫我規劃出國」「想去某國玩幾天」「排行程」「追蹤機票」「飯店訂哪一區」「這間餐廳適合排哪天」「出發前幫我總檢查」「旅費幫我分帳」，或貼旅遊貼文想排進行程。只問某地天氣、匯率、翻譯，或公司差旅報帳時不用。使用時先讀 SKILL.md，照十個步驟進行。
+category: Work and knowledge
+include_in_prompt: true
