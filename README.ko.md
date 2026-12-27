@@ -73,14 +73,27 @@ Muse에서 실제로 테스트한 내용을 줄여서 번역했습니다.
 
 ### 다른 에이전트(테스트하지 않음)
 
-[`overseas-trip-planner/`](overseas-trip-planner) 폴더는 널리 쓰이는 `SKILL.md` 구조를 따르므로 다른 에이전트의 스킬 폴더에 복사할 수 있습니다. 예:
-
-```bash
-cp -R overseas-trip-planner ~/.claude/skills/    # Claude Code
-cp -R overseas-trip-planner ~/.codex/skills/     # Codex
-```
+저장소 루트에서 사용하는 에이전트에 맞는 명령어를 실행하세요.
 
 절차에는 사이드 채팅과 예약된 작업 같은 Muse 기능이 나옵니다. 해당 기능이 없을 때의 대안도 적혀 있지만, 실제로 테스트한 곳은 Muse뿐입니다.
+
+#### [Codex](https://learn.chatgpt.com/docs/build-skills) 및 [Gemini CLI](https://geminicli.com/docs/cli/skills/)
+
+두 도구가 같은 스킬 폴더를 사용하므로 한 번만 설치하면 됩니다.
+
+```bash
+mkdir -p ~/.agents/skills
+cp -R overseas-trip-planner ~/.agents/skills/
+```
+
+Codex에서 `/skills`를, Gemini CLI에서 `/skills list`를 실행해 목록에 `overseas-trip-planner`가 있는지 확인하세요.
+
+#### Claude Code
+
+```bash
+mkdir -p ~/.claude/skills
+cp -R overseas-trip-planner ~/.claude/skills/
+```
 
 ### 업데이트와 삭제
 

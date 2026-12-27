@@ -73,14 +73,27 @@ You don't have to start at step 1. If your flights are booked, you leave in thre
 
 ### Other agents (not tested)
 
-The folder [`overseas-trip-planner/`](overseas-trip-planner) follows the common `SKILL.md` layout, so you can copy it into the skills folder of another agent, for example:
-
-```bash
-cp -R overseas-trip-planner ~/.claude/skills/    # Claude Code
-cp -R overseas-trip-planner ~/.codex/skills/     # Codex
-```
+From the repository root, run the commands for your agent.
 
 The workflow mentions Muse features such as side chats and scheduled tasks. The skill describes what to do when one of them is missing, but only Muse has been tested.
+
+#### [Codex](https://learn.chatgpt.com/docs/build-skills) and [Gemini CLI](https://geminicli.com/docs/cli/skills/)
+
+Both use the same skills folder. Run this once, even if you use both tools.
+
+```bash
+mkdir -p ~/.agents/skills
+cp -R overseas-trip-planner ~/.agents/skills/
+```
+
+Look for `overseas-trip-planner` in Codex with `/skills` or in Gemini CLI with `/skills list`.
+
+#### Claude Code
+
+```bash
+mkdir -p ~/.claude/skills
+cp -R overseas-trip-planner ~/.claude/skills/
+```
 
 ### Update or remove
 

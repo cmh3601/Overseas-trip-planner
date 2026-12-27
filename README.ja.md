@@ -73,14 +73,27 @@ Muse での実際のテストを要約して翻訳したものです。
 
 ### ほかのエージェント(未確認)
 
-[`overseas-trip-planner/`](overseas-trip-planner) フォルダは一般的な `SKILL.md` の構成なので、ほかのエージェントのスキルフォルダにコピーできます。
-
-```bash
-cp -R overseas-trip-planner ~/.claude/skills/    # Claude Code
-cp -R overseas-trip-planner ~/.codex/skills/     # Codex
-```
+リポジトリのルートで、使用するエージェントに応じて次のコマンドを実行します。
 
 手順にはサイドチャットや日時指定済みタスクなど、Muse の機能が出てきます。機能がない場合の代わりの方法も書いてありますが、動作を確認したのは Muse だけです。
+
+#### [Codex](https://learn.chatgpt.com/docs/build-skills) と [Gemini CLI](https://geminicli.com/docs/cli/skills/)
+
+両方のツールが同じスキルフォルダを使うため、インストールは一度で済みます。
+
+```bash
+mkdir -p ~/.agents/skills
+cp -R overseas-trip-planner ~/.agents/skills/
+```
+
+Codex では `/skills`、Gemini CLI では `/skills list` を実行し、一覧に `overseas-trip-planner` があることを確認します。
+
+#### Claude Code
+
+```bash
+mkdir -p ~/.claude/skills
+cp -R overseas-trip-planner ~/.claude/skills/
+```
 
 ### 更新と削除
 

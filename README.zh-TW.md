@@ -73,14 +73,27 @@
 
 ### 其他 AI 代理（未測試）
 
-[`overseas-trip-planner/`](overseas-trip-planner) 資料夾採用通用的 `SKILL.md` 結構，可以複製到其他代理的技能資料夾，例如：
-
-```bash
-cp -R overseas-trip-planner ~/.claude/skills/    # Claude Code
-cp -R overseas-trip-planner ~/.codex/skills/     # Codex
-```
+請在專案根目錄執行對應的指令。
 
 流程裡會提到副聊天室、排定任務等 Muse 功能。技能有寫缺少這些功能時的替代做法，但實際只在 Muse 測試過。
+
+#### [Codex](https://learn.chatgpt.com/docs/build-skills) 與 [Gemini CLI](https://geminicli.com/docs/cli/skills/)
+
+兩者共用技能資料夾，即使兩套工具都使用，也只需安裝一次。
+
+```bash
+mkdir -p ~/.agents/skills
+cp -R overseas-trip-planner ~/.agents/skills/
+```
+
+在 Codex 輸入 `/skills`，或在 Gemini CLI 輸入 `/skills list`，確認清單中有 `overseas-trip-planner`。
+
+#### Claude Code
+
+```bash
+mkdir -p ~/.claude/skills
+cp -R overseas-trip-planner ~/.claude/skills/
+```
 
 ### 更新或移除
 

@@ -73,14 +73,27 @@ Il n'est pas nécessaire de commencer à l'étape 1. Si vos vols sont réservés
 
 ### Autres agents (non testé)
 
-Le dossier [`overseas-trip-planner/`](overseas-trip-planner) suit la structure `SKILL.md` courante. Vous pouvez donc le copier dans le dossier de compétences d'un autre agent, par exemple :
-
-```bash
-cp -R overseas-trip-planner ~/.claude/skills/    # Claude Code
-cp -R overseas-trip-planner ~/.codex/skills/     # Codex
-```
+À la racine du dépôt, exécutez les commandes correspondant à votre agent.
 
 Le déroulé mentionne des fonctions de Muse, comme les discussions parallèles et les tâches planifiées. La compétence indique quoi faire si l'une d'elles manque, mais seul Muse a été testé.
+
+#### [Codex](https://learn.chatgpt.com/docs/build-skills) et [Gemini CLI](https://geminicli.com/docs/cli/skills/)
+
+Les deux outils utilisent le même dossier de compétences. Une seule installation suffit pour les deux.
+
+```bash
+mkdir -p ~/.agents/skills
+cp -R overseas-trip-planner ~/.agents/skills/
+```
+
+Vérifiez que `overseas-trip-planner` figure dans la liste avec `/skills` dans Codex ou `/skills list` dans Gemini CLI.
+
+#### Claude Code
+
+```bash
+mkdir -p ~/.claude/skills
+cp -R overseas-trip-planner ~/.claude/skills/
+```
 
 ### Mettre à jour ou supprimer
 
