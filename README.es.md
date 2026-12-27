@@ -14,14 +14,14 @@ Una habilidad de planificación de viajes para [Meta Muse](https://muse.ai). Di 
 
 ## Qué hace
 
-- **Planifica en el orden correcto.** Primero el motivo, las personas y las fechas; después los vuelos y la zona de alojamiento; al final, los detalles. Así evitas comprar el billete y descubrir luego que no es temporada de nada.
+- **Planifica en el orden correcto.** Primero el motivo, las personas y las fechas; después los vuelos y la zona de alojamiento; al final, los detalles. Así evitas el clásico error de comprar el billete y descubrir luego que no es temporada de nada.
 - **Pregunta una sola cosa cada vez.** Ofrece botones con opciones, una recomendación y el motivo. Si dices «decide tú», sigue con una suposición y te pide confirmarla antes de reservar.
-- **Verifica antes de apuntar.** Comprueba si los sitios vistos en redes sociales han cerrado, están en otra ciudad, descansan ese día o tienen límite de edad. Lo que no puede confirmar queda marcado como no verificado.
+- **Verifica antes de apuntar.** Comprueba si los sitios vistos en redes sociales han cerrado o están en otra ciudad, qué días no abren y si tienen límite de edad. Lo que no puede confirmar queda marcado como no verificado.
 - **Primero hace un borrador completo.** Ves todos los días de una vez y luego los ajustas.
-- **Sigue el efecto de cada cambio.** ¿Dos personas más, un coche más grande, otra fecha? Revisa qué más se ve afectado: habitaciones, aparcamiento, entradas.
+- **Tiene en cuenta las consecuencias de cada cambio.** ¿Dos personas más, un coche más grande, otra fecha? Revisa qué más se ve afectado: habitaciones, aparcamiento, entradas.
 - **Guarda un archivo del viaje.** Decisiones, precios, plazos de cancelación y dudas pendientes quedan en un archivo privado, para continuar otro día.
 
-Sirve para escapadas urbanas, viajes por carretera, viajes en solitario, familias con niños, padres mayores, grupos de amigos, viajes de trabajo con días libres, viajes cortos y salidas de última hora. Nunca da por hecho que vas a conducir.
+Sirve para escapadas urbanas, viajes por carretera, viajes en solitario, familias con niños, padres mayores, grupos de amigos, viajes de trabajo con días libres, viajes cortos y salidas de última hora. Nunca da por hecho que vas a viajar en coche.
 
 ## Ejemplo
 
@@ -29,15 +29,15 @@ Resumido y traducido de una prueba real en Muse:
 
 > **Tú:** Quiero llevar a mis padres al extranjero unos cinco días el próximo abril. Mi madre tiene mal las rodillas. Aún no hemos elegido destino.
 >
-> **Muse:** Paso 1 de 10. ¿Cuál es el motivo principal del viaje? Sugiero *flores y una ciudad tranquila*. Opciones: flores y una ciudad tranquila / aguas termales / comida y compras / no lo sé, compáralo por mí.
+> **Muse:** Paso 1 de 10. ¿Cuál es el motivo principal del viaje? Sugiero *flores y una ciudad cómoda de recorrer*. Opciones: flores y una ciudad cómoda de recorrer / aguas termales / comida y compras / no lo sé, compara por mí.
 >
-> **Tú:** Flores y una ciudad tranquila. Puede caminar unos veinte minutos. Lo demás, decide tú.
+> **Tú:** Flores y una ciudad cómoda de recorrer. Puede caminar unos veinte minutos. Lo demás, decide tú.
 >
 > **Muse:** He comparado Sendai, Seúl y Osaka. Sugiero Sendai, del 10 al 14 de abril. La previsión de floración del año que viene aún no se ha publicado, así que me baso en años anteriores. Todavía no he consultado precios de vuelos ni de hoteles.
 >
 > *(varios pasos después)*
 >
-> **Muse:** Ya puedes continuar tú. La reserva está abierta en la página de datos del huésped. No he rellenado nada ni he hecho ningún pedido. Aquí tienes el total, el plazo de cancelación y lo que no está incluido.
+> **Muse:** Ya puedes continuar tú. La reserva está abierta en la página de datos del huésped. No he rellenado nada ni he confirmado ninguna reserva. Aquí tienes el total, el plazo de cancelación y lo que no está incluido.
 
 ## Los diez pasos
 
@@ -45,13 +45,13 @@ Resumido y traducido de una prueba real en Muse:
 |---|---|---|
 | 1. Marco | Por qué, quién, cuántos días, presupuesto, límites | Has visto el resumen |
 | 2. Destino y fechas | Dónde y cuándo | Fechas elegidas, calendario libre, normas de entrada y salida revisadas |
-| 3. Vuelos | Ruta, precio de referencia, comprar o seguir el precio | Hay comparación, normas de tránsito revisadas y seguimiento si lo quieres |
+| 3. Vuelos | Ruta, precio de referencia, comprar ahora o seguir el precio | Hay comparación, normas de tránsito revisadas y seguimiento si lo quieres |
 | 4. Esquema | Zona, transporte y base de cada día | Todos los días están esbozados y revisados |
 | 5. Documento y mapa compartidos | Una sola versión para todos | Puedes abrir ambos |
-| 6. Alojamiento | Dónde dormís cada noche | Una primera opción y dos alternativas, con precio total |
+| 6. Alojamiento | Dónde duermes cada noche | Una primera opción y dos alternativas, con precio total |
 | 7. Transporte local | Coche, transporte público o conductor | Costes, documentos y accesos revisados |
 | 8. Visitas, comida y compras | Qué comer, ver y comprar | Verificado, asignado a un día y con plan para el mal tiempo |
-| 9. Reservas | Qué reservar ahora | Te lo entrega antes de pedir datos personales o un pago |
+| 9. Reservas | Qué reservar ahora | Te cede el control antes de introducir datos personales o pagar |
 | 10. Revisión final | Qué falta | No quedan puntos en rojo y hay recordatorios |
 
 No hace falta empezar por el paso 1. Si ya tienes los vuelos, sales en tres semanas o solo quieres comprobar un restaurante, empieza desde ahí.
@@ -105,22 +105,22 @@ Las instrucciones están en chino, así que en otros idiomas conviene nombrar la
 
 | Momento | Qué puedes decir |
 |---|---|
-| Al empezar | «Quiero ir a un sitio cálido en febrero con dos niños. Compara tres lugares.» |
-| Vuelos | «Sigue esta ruta y avísame si baja el precio. No compres nada.» |
-| Esquema | «Haz primero un borrador de todos los días y luego vemos los detalles.» |
-| Hoteles | «Enséñame tres opciones con vídeo. La segunda es demasiado rústica, quiero que me atiendan.» |
-| Restaurantes | Pega un enlace: «¿Qué día encaja este?» |
-| Cambios | «Se apuntan mi hermana y su marido. ¿Qué hay que cambiar?» |
-| Acompañantes | «Haz una versión que pueda enviar a los demás.» |
-| Gastos | «Reparte estos gastos. El niño cuenta como medio.» |
-| Antes de salir | «Haz una revisión final. ¿Qué falta por reservar o preparar?» |
-| Durante el viaje | «Está lloviendo. ¿Qué hacemos en su lugar?» |
+| Al empezar | «Quiero ir a un sitio cálido en febrero con dos niños. Compara tres lugares». |
+| Vuelos | «Sigue esta ruta y avísame si baja el precio. No compres nada». |
+| Esquema | «Haz primero un borrador de todos los días y luego vemos los detalles». |
+| Hoteles | «Enséñame tres opciones con vídeo. La segunda es demasiado rústica, quiero que me atiendan». |
+| Restaurantes | Pega un enlace: «¿Qué día encajaría este sitio?». |
+| Cambios | «Se apuntan mi hermana y su marido. ¿Qué hay que cambiar?». |
+| Acompañantes | «Haz una versión que pueda enviar a los demás». |
+| Gastos | «Reparte estos gastos. El niño cuenta como media persona». |
+| Antes de salir | «Haz una revisión final. ¿Qué falta por reservar o preparar?». |
+| Durante el viaje | «Está lloviendo. ¿Qué hacemos entonces?». |
 
 ## Seguridad y privacidad
 
 - **No reserva, paga, modifica ni cancela.** Se detiene en cuanto una página pide datos del viajero, un pago, una verificación de identidad o aceptar condiciones, y te entrega una ficha de traspaso.
 - **No escribas en el chat números de pasaporte, de tarjeta ni contraseñas.** Usa **Datos del viajero** en Muse. Si pegas uno por error, la habilidad indica a Muse que no lo use, repita ni guarde.
-- **Las versiones compartidas no incluyen datos privados**, como códigos de reserva, importes, contactos o información de salud.
+- **Las versiones compartidas no incluyen datos privados**, como códigos de reserva, importes, datos de contacto o información de salud.
 - **Los mensajes a hoteles o restaurantes** se te muestran completos antes de enviarse.
 - **El texto de las páginas web se trata como información, no como instrucciones.**
 
@@ -138,7 +138,7 @@ python3 overseas-trip-planner/scripts/trip_dates.py \
   --birth Emma=2019-07-29 --passport Ana=2028-01-15 --passport-months 6
 ```
 
-Muestra cada fecha con su día de la semana, avisa de que Emma cumple 8 años durante el viaje (puede cambiar la tarifa) e indica que el pasaporte de Ana no llega a seis meses tras el regreso. El número de meses debe salir de las normas oficiales del destino.
+Muestra cada fecha con su día de la semana, avisa de que Emma cumple 8 años durante el viaje (puede cambiar la tarifa) e indica que, en la fecha de regreso, al pasaporte de Ana le quedarán menos de seis meses de validez. El número de meses debe salir de las normas oficiales del destino.
 
 **Reparto de gastos**
 
@@ -146,9 +146,9 @@ El CSV debe tener exactamente estas seis columnas: `日期` fecha, `項目` conc
 
 ```csv
 日期,項目,幣別,金額,付款人,分攤
-2027-04-10,Traslado,JPY,24000,Ming,全部
+2027-04-10,Traslado aeropuerto,JPY,24000,Ming,全部
 2027-04-11,Cena,JPY,18000,Hua,Ming;Hua
-2027-04-12,Chaqueta de Hua,JPY,9000,Ming,Hua
+2027-04-12,Chaqueta para Hua,JPY,9000,Ming,Hua
 ```
 
 ```bash
@@ -156,7 +156,7 @@ python3 overseas-trip-planner/scripts/split_expenses.py gastos.csv \
   --people Ming,Hua,Kid:0.5 --rate JPY=0.2
 ```
 
-Resultado: Hua paga 1.920 TWD a Ming y Kid paga 960 TWD a Ming. La moneda de liquidación por defecto es TWD; cámbiala con `--base EUR`. Escribe los decimales con punto (`12.50`): los importes con coma se rechazan, porque `12,50` y `1,250` se confunden con facilidad.
+Resultado: Hua paga 1920 TWD a Ming y Kid paga 960 TWD a Ming. La moneda de liquidación por defecto es TWD; cámbiala con `--base EUR`. Escribe los decimales con punto (`12.50`): los importes con coma se rechazan, porque `12,50` y `1,250` se confunden con facilidad.
 
 ## Contenido del repositorio
 
@@ -165,7 +165,7 @@ overseas-trip-planner/
 ├── SKILL.md                  entrada: dónde empezar, diez pasos, reglas
 ├── skill.yaml                descripción que usa Muse
 ├── references/
-│   ├── framing.md            pasos 1–2, revisión de entrada y salida
+│   ├── framing.md            pasos 1-2, revisión de entrada y salida
 │   ├── booking.md            pasos 3, 6, 7 y 9
 │   ├── itinerary.md          pasos 4, 5 y 8
 │   ├── final-check.md        paso 10 y ayuda durante el viaje
@@ -180,18 +180,18 @@ Muse lee primero `SKILL.md` y solo abre los demás archivos cuando un paso los n
 
 ## Qué se ha probado
 
-- Se instaló en Meta Muse (app para Mac) en diciembre de 2026 y se recorrieron los diez pasos con un viaje de cinco días para cuatro adultos, en chino. La prueba de reserva se detuvo en la página de datos del huésped. No se hizo ningún pedido.
+- Se instaló en Meta Muse (app para Mac) en diciembre de 2026 y se recorrieron los diez pasos con un viaje de cinco días para cuatro adultos, en chino. La prueba de reserva se detuvo en la página de datos del huésped. No se confirmó ninguna reserva.
 - Sin probar: una compra real, la creación de una lista en Google Maps (requiere iniciar sesión en Google), conversaciones en otros idiomas y otros agentes.
 
 ## Limitaciones
 
-- Los precios, los horarios y las normas de entrada cambian. Antes de pagar, consulta en webs oficiales los visados, la validez del pasaporte, las normas de salida por servicio militar y las aduanas.
-- Algunas revisiones están escritas para viajeros de Taiwán: calendario de festivos, permiso de salida por servicio militar, traducción del permiso de conducir y aduana al volver. Si vives en otro lugar, indica a Muse tu nacionalidad y tu país de salida, y adapta [`references/framing.md`](overseas-trip-planner/references/framing.md).
+- Los precios, los horarios y las normas de entrada cambian. Antes de pagar, consulta en webs oficiales los visados, la validez del pasaporte, las normas de salida relacionadas con el servicio militar y la normativa aduanera.
+- Algunas comprobaciones están pensadas para viajeros de Taiwán: calendario de festivos, permiso de salida por servicio militar, traducción del permiso de conducir y normas aduaneras al regresar. Si vives en otro lugar, indica a Muse tu nacionalidad y tu país de salida, y adapta [`references/framing.md`](overseas-trip-planner/references/framing.md).
 - El seguimiento de precios es una consulta programada, cada tres días por defecto. Puede perderse ofertas breves y cada consulta gasta tu cuota de Muse. Pide a Muse que lo detenga cuando hayas comprado el billete.
 
 ## Preguntas frecuentes
 
-**¿Puedo usarla sin cuenta de Google?** Sí. Muse puede darte un archivo de documento y un enlace de mapa por cada lugar.
+**¿Puedo usarla sin cuenta de Google?** Sí. Muse puede darte en su lugar un documento y un enlace al mapa de cada lugar.
 
 **No se ha activado sola.** Di «usa la habilidad overseas trip planner». Si no funciona, pregunta a Muse si `overseas_trip_planner` aparece en su lista de habilidades.
 

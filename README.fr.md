@@ -15,13 +15,13 @@ Une compétence de planification de voyages pour [Meta Muse](https://muse.ai). D
 ## Ce qu'elle fait
 
 - **Elle planifie dans le bon ordre.** D'abord le but, les personnes et les dates, puis les vols et le quartier où loger, enfin les détails. Vous évitez ainsi d'acheter un billet avant de découvrir que ce n'est la saison de rien.
-- **Elle pose une seule question à la fois.** Des boutons proposent des choix, avec une recommandation et sa raison. Si vous dites « décide pour moi », elle avance avec une hypothèse, puis vous demande de la confirmer avant toute réservation.
-- **Elle vérifie avant de noter.** Pour les adresses vues sur les réseaux sociaux, elle contrôle les fermetures, les erreurs de ville, les jours de repos et les limites d'âge. Ce qu'elle ne peut pas confirmer est signalé comme non vérifié.
-- **Elle ébauche d'abord tout le voyage.** Vous voyez chaque journée d'un coup, puis vous affinez.
+- **Elle pose une seule question à la fois.** Des boutons proposent des choix, avec une recommandation justifiée. Si vous dites « décide pour moi », elle avance en partant d'une hypothèse, puis vous demande de la confirmer avant toute réservation.
+- **Elle vérifie avant de noter.** Pour les adresses vues sur les réseaux sociaux, elle contrôle les fermetures définitives, les confusions de ville, les jours de fermeture et les limites d'âge. Ce qu'elle ne peut pas confirmer est signalé comme non vérifié.
+- **Elle ébauche d'abord tout le voyage.** Vous avez une vue d'ensemble de toutes les journées, puis vous affinez.
 - **Elle suit les conséquences d'un changement.** Deux personnes de plus, une voiture plus grande, une autre date ? Elle regarde ce qui est touché : chambres, stationnement, billets.
 - **Elle tient un dossier de voyage.** Décisions, prix, délais d'annulation et points en suspens restent dans un fichier privé, pour reprendre plusieurs jours après.
 
-Elle convient aux séjours en ville, aux road trips, aux voyages en solo, avec des enfants, avec des parents âgés, entre amis, aux déplacements professionnels avec du temps libre, aux courts séjours et aux départs de dernière minute. Elle ne suppose jamais que vous allez conduire.
+Elle convient aux séjours en ville, aux road trips, aux voyages en solo, avec des enfants, avec des parents âgés, entre amis, aux déplacements professionnels avec des jours libres, aux courts séjours et aux départs de dernière minute. Elle ne part jamais du principe que vous aurez une voiture.
 
 ## Exemple
 
@@ -29,9 +29,9 @@ Résumé et traduit d'un test réel dans Muse :
 
 > **Vous :** Je voudrais emmener mes parents à l'étranger environ cinq jours en avril prochain. Ma mère a mal aux genoux. Nous n'avons pas choisi la destination.
 >
-> **Muse :** Étape 1 sur 10. Quel est le but principal du voyage ? Je suggère *fleurs et ville tranquille*. Choix : fleurs et ville tranquille / sources chaudes / gastronomie et shopping / je ne sais pas, compare pour moi.
+> **Muse :** Étape 1 sur 10. Quel est le but principal du voyage ? Je suggère *fleurs et ville facile à parcourir*. Choix : fleurs et ville facile à parcourir / sources chaudes / gastronomie et shopping / je ne sais pas, compare pour moi.
 >
-> **Vous :** Fleurs et ville tranquille. Elle peut marcher une vingtaine de minutes. Décide du reste.
+> **Vous :** Fleurs et ville facile à parcourir. Elle peut marcher une vingtaine de minutes. Décide du reste.
 >
 > **Muse :** J'ai comparé Sendai, Séoul et Osaka. Je suggère Sendai, du 10 au 14 avril. Les prévisions de floraison de l'an prochain ne sont pas encore publiées, je me fonde donc sur les années passées. Les prix des vols et des hôtels ne sont pas encore vérifiés.
 >
@@ -45,13 +45,13 @@ Résumé et traduit d'un test réel dans Muse :
 |---|---|---|
 | 1. Cadre | Pourquoi, avec qui, combien de jours, budget, contraintes | Vous avez vu le résumé |
 | 2. Destination et dates | Où et quand | Dates choisies, agenda libre, règles d'entrée et de sortie vérifiées |
-| 3. Vols | Trajet, prix de référence, acheter ou suivre le prix | Comparatif prêt, règles de transit vérifiées, suivi en place si vous le souhaitez |
-| 4. Trame | Quartier, transport et base de chaque jour | Toutes les journées sont ébauchées et relues |
+| 3. Vols | Trajet, prix de référence, acheter maintenant ou suivre le prix | Comparatif prêt, règles de transit vérifiées, suivi en place si vous le souhaitez |
+| 4. Trame | Secteur, transport et point de chute de chaque jour | Toutes les journées sont ébauchées et ont fait l'objet d'un autocontrôle |
 | 5. Document et carte partagés | Une seule version pour tous | Vous pouvez ouvrir les deux |
 | 6. Hébergement | Où dormir chaque nuit | Un premier choix et deux solutions de repli, avec le prix total |
 | 7. Transport sur place | Voiture, transports en commun ou chauffeur | Coûts, documents et accès vérifiés |
-| 8. Visites, repas, achats | Quoi manger, voir et acheter | Vérifié, placé dans une journée, avec un plan en cas de mauvais temps |
-| 9. Réservations | Quoi réserver maintenant | La main vous est rendue avant toute donnée personnelle ou tout paiement |
+| 8. Visites, repas, achats | Quoi manger, voir et acheter | Tout est vérifié et réparti par jour, avec une solution de repli en cas de mauvais temps |
+| 9. Réservations | Quoi réserver maintenant | La main vous est rendue avant toute saisie de données personnelles ou tout paiement |
 | 10. Contrôle final | Ce qui manque encore | Plus aucun point rouge, rappels programmés |
 
 Il n'est pas nécessaire de commencer à l'étape 1. Si vos vols sont réservés, si vous partez dans trois semaines ou si vous voulez seulement vérifier un restaurant, elle part de là.
@@ -71,7 +71,7 @@ Il n'est pas nécessaire de commencer à l'étape 1. Si vos vols sont réservés
 4. L'installation a réussi si vous voyez 12 fichiers et si le résultat commence par `共 12 天 11 夜` (12 jours, 11 nuits).
 5. Ouvrez une autre discussion et commencez à planifier.
 
-### Autres agents (non testé)
+### Autres agents (non testés)
 
 À la racine du dépôt, exécutez les commandes correspondant à votre agent.
 
@@ -138,7 +138,7 @@ python3 overseas-trip-planner/scripts/trip_dates.py \
   --birth Emma=2019-07-29 --passport Ana=2028-01-15 --passport-months 6
 ```
 
-Le script affiche chaque date avec le jour de la semaine, signale qu'Emma aura 8 ans pendant le voyage (le tarif peut changer) et indique que le passeport d'Ana n'atteint pas six mois après le retour. Le nombre de mois doit venir des règles officielles de la destination.
+Le script affiche chaque date avec le jour de la semaine, signale qu'Emma aura 8 ans pendant le voyage (le tarif peut changer) et indique qu'à la date du retour, le passeport d'Ana sera valable moins de six mois. Le nombre de mois doit venir des règles officielles de la destination.
 
 **Partage des dépenses**
 
@@ -148,7 +148,7 @@ Le CSV doit contenir exactement ces six colonnes : `日期` date, `項目` libel
 日期,項目,幣別,金額,付款人,分攤
 2027-04-10,Transfert aéroport,JPY,24000,Ming,全部
 2027-04-11,Dîner,JPY,18000,Hua,Ming;Hua
-2027-04-12,Veste de Hua,JPY,9000,Ming,Hua
+2027-04-12,Veste pour Hua,JPY,9000,Ming,Hua
 ```
 
 ```bash
@@ -180,18 +180,18 @@ Muse lit d'abord `SKILL.md` et n'ouvre les autres fichiers que lorsqu'une étape
 
 ## Ce qui a été testé
 
-- Installée dans Meta Muse (application Mac) en décembre 2026, la compétence a parcouru les dix étapes pour un voyage de cinq jours à quatre adultes, en chinois. Le test de réservation s'est arrêté à la page des informations client. Rien n'a été commandé.
+- Installée dans Meta Muse (application Mac) en décembre 2026, la compétence a parcouru les dix étapes en chinois, pour un voyage de cinq jours avec quatre adultes. Le test de réservation s'est arrêté à la page des informations client. Rien n'a été commandé.
 - Non testé : un achat réel, la création d'une liste Google Maps (connexion à Google nécessaire), les conversations dans d'autres langues et les autres agents.
 
 ## Limites
 
-- Les prix, les horaires et les règles d'entrée changent. Avant de payer, vérifiez sur les sites officiels les visas, la validité du passeport, les règles de sortie liées au service militaire et la douane.
-- Certains contrôles sont écrits pour les voyageurs de Taïwan : calendrier des jours fériés, autorisation de sortie liée au service militaire, traduction du permis de conduire, règles douanières au retour. Si vous vivez ailleurs, indiquez à Muse votre nationalité et votre pays de départ, et adaptez [`references/framing.md`](overseas-trip-planner/references/framing.md).
+- Les prix, les horaires et les règles d'entrée changent. Avant de payer, vérifiez sur les sites officiels les visas, la validité du passeport, les règles de sortie du territoire liées au service militaire et la réglementation douanière.
+- Certains contrôles sont conçus pour les voyageurs de Taïwan : calendrier des jours fériés, autorisation de sortie liée au service militaire, traduction du permis de conduire, règles douanières au retour. Si vous vivez ailleurs, indiquez à Muse votre nationalité et votre pays de départ, et adaptez [`references/framing.md`](overseas-trip-planner/references/framing.md).
 - Le suivi des prix est une vérification programmée, tous les trois jours par défaut. Il peut manquer une promotion courte et chaque passage consomme votre quota Muse. Demandez à Muse de l'arrêter une fois le billet acheté.
 
 ## Questions fréquentes
 
-**Puis-je l'utiliser sans compte Google ?** Oui. Muse peut fournir à la place un fichier et un lien de carte par lieu.
+**Puis-je l'utiliser sans compte Google ?** Oui. Muse peut fournir à la place un document et un lien vers la carte de chaque lieu.
 
 **Elle ne s'est pas lancée toute seule.** Dites « utilise la compétence overseas trip planner ». Si cela ne suffit pas, demandez à Muse si `overseas_trip_planner` figure dans sa liste de compétences.
 
